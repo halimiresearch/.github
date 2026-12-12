@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Security vulnerability
+    url: mailto:hello@halimiresearch.com
+    about: Report security issues privately by email, not in public issues.
+  - name: Halimi Research website
+    url: https://halimiresearch.com
+    about: Learn more about Halimi Research.
